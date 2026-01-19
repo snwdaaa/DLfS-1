@@ -1,0 +1,7 @@
+name: DLfS-1
+channels:
+  - defaults
+dependencies:
+  - python=3.13
+  - matplotlib
+prefix: C:\Users\user\anaconda3\envs\DLfS-1
